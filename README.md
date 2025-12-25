@@ -110,6 +110,9 @@ We have released the following models and datasets on [Hugging Face](https://hug
 - Contribute real-world robot data
 
 ---
+## Ecosystem / Integrations
+
+- TriBrain: 3-brain closed-loop controller for WoW rollouts (external; runs via subprocess, no WoW changes): https://github.com/analise2024/Tribrain
 
 ## 📬 Contact
 - Email: litwellchi@gmail.com
